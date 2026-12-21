@@ -1,0 +1,321 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Fataar | Senior Communications & Stakeholder Engagement Leader</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#090E1A',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        gold: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                            700: '#B45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle custom animations & scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Subtle grid pattern for hero */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(217, 119, 6, 0.12) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        /* Accordion smooth transition */
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.35s ease-out;
+        }
+        .accordion-item.open .accordion-content {
+            grid-template-rows: 1fr;
+        }
+        .accordion-inner {
+            overflow: hidden;
+        }
+        .accordion-item.open .accordion-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-gold-600 selection:text-white">
+
+    <!-- Navigation Bar -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-900/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand / Logo -->
+                <a href="#top" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-gold-500 to-gold-700 flex items-center justify-center text-white font-heading font-bold text-lg shadow-lg shadow-gold-600/20">
+                        JF
+                    </div>
+                    <div class="hidden sm:block">
+                        <p class="text-white font-heading font-bold text-base leading-tight tracking-tight">Joseph Fataar</p>
+                        <p class="text-slate-400 text-xs font-medium">Executive Profile</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#about" class="hover:text-gold-400 transition-colors">Executive Summary</a>
+                    <a href="#experience" class="hover:text-gold-400 transition-colors">Career Timeline</a>
+                    <a href="#skills" class="hover:text-gold-400 transition-colors">Core Competencies</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-lg bg-gold-600 hover:bg-gold-500 text-white font-semibold transition-all shadow-md shadow-gold-600/25">
+                        Let's Connect
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-white/10 px-5 py-4 space-y-3 shadow-2xl">
+            <a href="#about" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium">Executive Summary</a>
+            <a href="#experience" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium">Career Timeline</a>
+            <a href="#skills" class="mobile-link block py-2 text-slate-200 hover:text-gold-400 font-medium">Core Competencies</a>
+            <a href="#contact" class="mobile-link block w-full text-center py-3 mt-2 rounded-lg bg-gold-600 text-white font-semibold">Let's Connect</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="top" class="relative bg-navy-900 text-white pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <!-- Subtle Decorative Background -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-40 pointer-events-none"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold-600/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-navy-950/60 to-transparent pointer-events-none"></div>
+
+        <div class="relative max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <!-- Location & Availability Badge -->
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navy-800 border border-gold-600/30 text-gold-400 text-xs sm:text-sm font-medium mb-6 shadow-sm">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                        </span>
+                        Based in Durban, South Africa | Open to Senior Leadership & Advisory Roles
+                    </div>
+
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight mb-4">
+                        Joseph Fataar
+                    </h1>
+                    <h2 class="font-heading text-xl sm:text-2xl font-semibold text-gold-400 mb-5">
+                        Senior Communications &amp; Stakeholder Engagement Leader
+                    </h2>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                        20+ Years Driving Corporate Reputation, Strategic PR &amp; Mega-Project Engagement Across the UAE, UK &amp; South Africa.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-gold-600 hover:bg-gold-500 text-white font-semibold shadow-lg shadow-gold-600/30 transition-all hover:-translate-y-0.5">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                            Let's Connect
+                        </a>
+                        <a href="https://www.linkedin.com/in/joseph-fataar" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold transition-all hover:-translate-y-0.5">
+                            <i data-lucide="linkedin" class="w-5 h-5 text-gold-400"></i>
+                            View LinkedIn / CV
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Profile Photo Frame -->
+                <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                    <div class="relative">
+                        <!-- Subtle Gold Accent Ring -->
+                        <div class="absolute -inset-2.5 rounded-3xl bg-gradient-to-tr from-gold-600 via-gold-400 to-navy-700 opacity-70 blur-sm"></div>
+                        <div class="relative w-64 h-72 sm:w-72 sm:h-80 lg:w-80 lg:h-96 rounded-2xl overflow-hidden border-2 border-gold-500/80 shadow-2xl bg-navy-800">
+                            <img 
+                                src="profile.jpg" 
+                                alt="Joseph Fataar - Senior Communications Specialist" 
+                                class="w-full h-full object-cover object-top"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x750/1E293B/D97706?text=Joseph+Fataar';"
+                            />
+                        </div>
+                        <!-- Floating Credential Pill -->
+                        <div class="absolute -bottom-4 -left-4 sm:-left-6 bg-navy-800 border border-slate-700 px-4 py-3 rounded-xl shadow-xl flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-gold-600/20 flex items-center justify-center text-gold-400">
+                                <i data-lucide="globe" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-white font-heading font-bold text-sm">Global Track Record</p>
+                                <p class="text-slate-400 text-xs">UAE • UK • South Africa</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Metrics Bar (Animated Counters) -->
+    <section class="relative z-20 -mt-10 max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-2xl shadow-xl border border-slate-200/80 p-6 sm:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
+            <div class="space-y-1">
+                <p class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+                    <span class="counter" data-target="20">0</span>+
+                </p>
+                <p class="text-xs sm:text-sm font-medium text-slate-600">Years Global Experience</p>
+            </div>
+            <div class="space-y-1">
+                <p class="font-heading text-3xl sm:text-4xl font-extrabold text-gold-600">
+                    <span class="counter" data-target="3">0</span>
+                </p>
+                <p class="text-xs sm:text-sm font-medium text-slate-600">Major Markets (UAE, UK, SA)</p>
+            </div>
+            <div class="space-y-1">
+                <p class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900">
+                    <span class="counter" data-target="5">0</span>+
+                </p>
+                <p class="text-xs sm:text-sm font-medium text-slate-600">Flagship Infrastructure &amp; Energy Brands</p>
+            </div>
+            <div class="space-y-1">
+                <p class="font-heading text-3xl sm:text-4xl font-extrabold text-gold-600">
+                    <span class="counter" data-target="360">0</span>°
+                </p>
+                <p class="text-xs sm:text-sm font-medium text-slate-600">Earned, Owned &amp; Paid Strategy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Executive Summary Section -->
+    <section id="about" class="py-20 lg:py-24 max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-start reveal">
+            <!-- Section Header -->
+            <div class="lg:col-span-5">
+                <p class="text-gold-600 font-heading font-bold text-sm uppercase tracking-wider mb-2">Executive Summary</p>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight mb-6">
+                    Strategic Communication That Aligns Leadership, Stakeholders &amp; Brand Trust
+                </h2>
+                
+                <!-- Education Highlight Card -->
+                <div class="bg-navy-900 text-white rounded-2xl p-6 shadow-lg border border-navy-800">
+                    <div class="flex items-start gap-4">
+                        <div class="p-3 rounded-xl bg-gold-600/20 text-gold-400 shrink-0">
+                            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-gold-400 mb-1">Academic Qualification</p>
+                            <h3 class="font-heading font-bold text-lg text-white">University of KwaZulu-Natal</h3>
+                            <p class="text-slate-300 text-sm mt-1">Bachelor of Social Science (Media &amp; Communications and Sociology)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Narrative Content -->
+            <div class="lg:col-span-7 space-y-5 text-slate-600 text-base sm:text-lg leading-relaxed">
+                <p>
+                    With over <strong>20 years of international experience</strong> in stakeholder engagement, corporate communications, and public relations, I specialize in designing and executing integrated communication programs across <strong>earned, owned, and paid media</strong>.
+                </p>
+                <p>
+                    My career spans flagship energy corporations in the UAE and multi-billion-pound infrastructure programs in the UK—including <strong>ADNOC Drilling, HS2, and the Lower Thames Crossing</strong>. I have a proven track record of collaborating directly with senior leadership, cross-functional teams, investor relations, and regulatory bodies to safeguard corporate reputation and drive measurable engagement.
+                </p>
+                <p>
+                    Whether leading external communications during earnings cycles, managing complex public consultations for regulatory compliance, or guiding internal communications to support HR initiatives, I bring calm strategic clarity and disciplined project delivery to high-stakes environments.
+                </p>
+
+                <!-- Key Value Pillars -->
+                <div class="grid sm:grid-cols-2 gap-4 pt-4">
+                    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200 shadow-sm">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0"></i>
+                        <span class="text-sm font-semibold text-navy-900">C-Suite &amp; Investor Relations Support</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200 shadow-sm">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0"></i>
+                        <span class="text-sm font-semibold text-navy-900">Regulatory &amp; Public Consultation</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200 shadow-sm">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0"></i>
+                        <span class="text-sm font-semibold text-navy-900">PR, Media &amp; Influencer Strategy</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-slate-200 shadow-sm">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0"></i>
+                        <span class="text-sm font-semibold text-navy-900">Agency &amp; Cross-Functional Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Career Timeline -->
+    <section id="experience" class="py-20 lg:py-24 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-5xl mx-auto px-5 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <p class="text-gold-600 font-heading font-bold text-sm uppercase tracking-wider mb-2">Career Trajectory</p>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy-900 mb-4">
+                    Interactive Experience Timeline
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Tap any role below to expand detailed responsibilities and key achievements.
+                </p>
+            </div>
+
+            <!-- Timeline Container -->
+            <div class="relative border-l-2 border-navy-900/15 ml-4 sm:ml-6 space-y-6 reveal">
+                
+                <!-- Role 1: ADNOC Drilling (Open by default) -->
+                <div class="accordion-item open relative pl-7 sm:pl-10">
+                    <span class="absolute -left-[9px] top-6 w-4 h-4 rounded-full bg-gold-600 ring-4 ring-slate-100"></span>
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow overflow-hidden">
+                        <button onclick="toggleAccordion(this)" class="w-full text-left p-5 sm:p-6 flex items-start justify-between gap-4">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                                    <span class="px-2.5 py-0.5 rounded-full bg-navy-900 text-white text-xs font-semibold">07/2023 – 08/2026</span>
+                                    <span class="text-xs font-medium text-slate-500 flex items-center gap-1">
+                                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-600"></i> Abu Dhabi, UAE
+                                    </span>
+                                </div>
+                                <h3 class="font-heading text-lg sm:text-xl font-bold text-navy-900">
+                                    Senior Communications Specialist – External Communications
+                                </h3>
+                                <p class="text-gold-600 font-semibold text-sm">ADNOC Drilling</p>
+                            </div>
+                            <i data-lucide="chevron-down" class="accordion-icon w-5 h-5 text-slate-400 shrink-0 mt-1 transition-transform duration-300"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <div class="px-5 sm:px-6 pb-6 pt-2 border-t border-slate-100 space-y-4">
+                                    <ul class="space-y-2 text-slate-600 text-sm sm:text-base list-disc list-inside marker:text-gold-600">
+                                        <li>Lead the development and execution of external communication strategies to enhance cor
